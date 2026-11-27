@@ -1,4 +1,4 @@
-from fuctions import add, update_final_price, print_product, menu
+from Fundamentos.inventario import add, update_final_price, print_product, menu
 import os
 
 products = []

@@ -1,6 +1,6 @@
 from random import randint
 import os
-from biblioteca import z, somar
+from PythonIntroduçao.biblioteca import z, somar
 
 x = 5
 print(f"o valor de é {x}")
